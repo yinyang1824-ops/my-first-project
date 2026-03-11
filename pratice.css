@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+       background-color: rgba(0, 0, 0,);
+       background-image: url(netflix.jpg);
+       background-repeat: no-repeat;
+       background-position:center;
+       background-size: cover;
+       position: relative;
+       width: 100%;
+       height: 100vh;
+}
+
+   .navbar{
+       width: 100%;
+       height: 80px;
+       display: flex;
+       justify-content: space-around;
+       align-items: center;
+       background-color: rgba(0, 0, 0, 0.5);
+       background-blend-mode:soft-light;
+       margin: 0px,0px,120px;
+       padding: 0px ,80px;
+       position: relative;
+   }
+   .navbar_logo{
+       width: 148px;
+       height: 50px;
+       background-image: url(netflixlogo.jpg);
+       background-position: center;
+       background-size: cover;
+       position: relative;
+   }
+   .sign_in {
+    height: 34px;
+    background-color: rgb(247, 3, 3);
+    color: white;
+    width: 79px;
+    font-size: 17px;
+    font-weight: 600;
+    border: 0.5em;
+    border-radius: 3px;
+    position: relative;
+   }
+   .navbar_space{
+    width: 50vw;
+    height: 80px;
+    margin: 2rem;
+    margin-bottom: 0%;
+    margin-top: 0%;
+   }
+
+    .box1_container{
+        width: 100%;
+        height: 50vh;
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        text-align: center;
+        align-content: center;
+        color: white;
+        margin: 80px auto;
+        position: relative;
+    }
+    b{
+        font-size: 50px;
+    }
+ 
+    .email{
+        width: 315px;
+        height: 55px;
+        background-color: rgba(0, 0, 0, 0.5);
+        color:whitesmoke;
+    }
+
+    .submit{
+        width: 155px;
+        height: 55px;
+        background-color: rgba(255, 0, 0, 0.95);
+        color:aliceblue;
+        font-size: larger;
+        font-weight: bolder;
+        text-align: center;
+        border: 0.5px;
+        border-radius: 2px;
+    }
+    header{
+        background-color: black;
+    }
+    @keyframes animation{
+        from{
+            transform: rotate(0);
+        }
+        to{
+            transform: rotate(45%);
+        }
+       }
